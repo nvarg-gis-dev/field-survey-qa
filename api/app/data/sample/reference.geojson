@@ -1,0 +1,8505 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534985,
+     8.9750128
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000001",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2015
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346395,
+     8.9750195
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000002",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342528,
+     8.9750199
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000003",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338979,
+     8.9749958
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000004",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533567,
+     8.9749954
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000005",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331551,
+     8.9750089
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000006",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5328031,
+     8.9749812
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000007",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324379,
+     8.9750081
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000008",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5321101,
+     8.9749882
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000009",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317288,
+     8.9749662
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000010",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313694,
+     8.9749624
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000011",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309751,
+     8.9750026
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000012",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306269,
+     8.9749585
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000013",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302533,
+     8.9749692
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000014",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5299103,
+     8.9749708
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000015",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295583,
+     8.9749606
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000016",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291766,
+     8.9749668
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000017",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288396,
+     8.9749887
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000018",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284343,
+     8.9749476
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000019",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528081,
+     8.9749902
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000020",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277103,
+     8.9749904
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000021",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273687,
+     8.9749627
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000022",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269713,
+     8.9749493
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000023",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266117,
+     8.9749721
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000024",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262543,
+     8.9749446
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000025",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5350116,
+     8.9762586
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000026",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346329,
+     8.9762893
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000027",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342922,
+     8.97629
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000028",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5339224,
+     8.9762764
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000029",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335299,
+     8.9762498
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000030",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331626,
+     8.9762688
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000031",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327867,
+     8.9762683
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000032",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.532458,
+     8.9762497
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000033",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320917,
+     8.976262
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000034",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317227,
+     8.9762264
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000035",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313742,
+     8.9762357
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000036",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5310136,
+     8.9762514
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000037",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530631,
+     8.9762303
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000038",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302808,
+     8.976229
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000039",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298927,
+     8.9762639
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000040",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295416,
+     8.9762708
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000041",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291563,
+     8.9762457
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000042",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287997,
+     8.9762597
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000043",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284571,
+     8.9762665
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000044",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280651,
+     8.9762189
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000045",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277028,
+     8.9762341
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000046",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273618,
+     8.9762297
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000047",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5270035,
+     8.9762113
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000048",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526618,
+     8.9762464
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000049",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262839,
+     8.9762276
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000050",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5350062,
+     8.9775302
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000051",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534653,
+     8.9775115
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000052",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342467,
+     8.9775115
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000053",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338894,
+     8.9775495
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000054",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335236,
+     8.9775013
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000055",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331557,
+     8.97751
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000056",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5328095,
+     8.9775119
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000057",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324396,
+     8.9775211
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000058",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320992,
+     8.977525
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000059",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317369,
+     8.9775185
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000060",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.531343,
+     8.9774947
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000061",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309899,
+     8.977502
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000062",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306209,
+     8.9775331
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000063",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302462,
+     8.9775204
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000064",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298896,
+     8.9775196
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000065",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295302,
+     8.9775193
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000066",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291661,
+     8.9775229
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000067",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288164,
+     8.9774833
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000068",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284675,
+     8.9774986
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000069",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280815,
+     8.9775065
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000070",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277299,
+     8.9774942
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000071",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273554,
+     8.9775201
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000072",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269674,
+     8.9774989
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000073",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266374,
+     8.9775131
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000074",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262832,
+     8.9775162
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000075",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349967,
+     8.978798
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000076",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346322,
+     8.9788185
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000077",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342483,
+     8.9787995
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000078",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338902,
+     8.9788124
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000079",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335142,
+     8.9787832
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000080",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331569,
+     8.9787904
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000081",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5328072,
+     8.9787907
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000082",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324212,
+     8.9787661
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000083",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320927,
+     8.9787807
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000084",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317367,
+     8.9788074
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000085",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313693,
+     8.9787904
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000086",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309711,
+     8.9787642
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000087",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306215,
+     8.9787716
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000088",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302742,
+     8.9787622
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000089",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298919,
+     8.9787517
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000090",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295469,
+     8.9787993
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000091",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2004
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291536,
+     8.9787717
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000092",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288035,
+     8.9787627
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000093",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284432,
+     8.978777
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000094",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280839,
+     8.9787435
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000095",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277021,
+     8.9787567
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000096",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273529,
+     8.9787783
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000097",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5270041,
+     8.9787732
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000098",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266386,
+     8.9787906
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000099",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262288,
+     8.9787694
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000100",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349574,
+     8.9800623
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000101",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346049,
+     8.9800763
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000102",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342648,
+     8.9800826
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000103",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338627,
+     8.9800711
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000104",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335092,
+     8.9800829
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000105",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331489,
+     8.9800716
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000106",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327997,
+     8.9800748
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000107",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324457,
+     8.9800326
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000108",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320914,
+     8.9800647
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000109",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316837,
+     8.9800472
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000110",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313443,
+     8.980052
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000111",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309943,
+     8.9800561
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000112",
+    "status": "RETIRED",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306248,
+     8.9800718
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000113",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302461,
+     8.9800711
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000114",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5299044,
+     8.9800319
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000115",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295035,
+     8.9800545
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000116",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529145,
+     8.9800539
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000117",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287835,
+     8.9800306
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000118",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284354,
+     8.9800172
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000119",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528061,
+     8.9800112
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000120",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276994,
+     8.9800497
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000121",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273321,
+     8.9800326
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000122",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269991,
+     8.9800582
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000123",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266173,
+     8.9800284
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000124",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262738,
+     8.9800549
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000125",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349749,
+     8.9813247
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000126",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.53462,
+     8.981344
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000127",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342665,
+     8.9813042
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000128",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5339049,
+     8.9813282
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000129",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335146,
+     8.9813401
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000130",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2004
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331736,
+     8.9813454
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000131",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327686,
+     8.9813382
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000132",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324238,
+     8.9812942
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000133",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320727,
+     8.9813111
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000134",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316957,
+     8.981292
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000135",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313629,
+     8.9812939
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000136",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309479,
+     8.981323
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000137",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306101,
+     8.9813237
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000138",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302299,
+     8.9813255
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000139",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5299043,
+     8.9813292
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000140",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295185,
+     8.9813208
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000141",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291545,
+     8.9813227
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000142",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287665,
+     8.9812803
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000143",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284227,
+     8.981289
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000144",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280642,
+     8.9813086
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000145",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277116,
+     8.98132
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000146",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273445,
+     8.9812722
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000147",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269703,
+     8.9812984
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000148",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266109,
+     8.9813058
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000149",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.52627,
+     8.9812693
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000150",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349517,
+     8.98259
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000151",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534584,
+     8.9826153
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000152",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342615,
+     8.9826019
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000153",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338753,
+     8.9825768
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000154",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335357,
+     8.9826088
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000155",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331412,
+     8.9825799
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000156",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327987,
+     8.9826059
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000157",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324144,
+     8.9825743
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000158",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2002
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320468,
+     8.9825887
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000159",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316808,
+     8.9825767
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000160",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313531,
+     8.9825688
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000161",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309451,
+     8.9826004
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000162",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306189,
+     8.9825611
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000163",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302657,
+     8.9825542
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000164",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298736,
+     8.9825665
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000165",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295198,
+     8.9825855
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000166",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291309,
+     8.9825888
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000167",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287683,
+     8.9825978
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000168",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284314,
+     8.9825583
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000169",
+    "status": "RETIRED",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280329,
+     8.9825628
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000170",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277053,
+     8.9825468
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000171",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273292,
+     8.982569
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000172",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269795,
+     8.9825906
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000173",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265787,
+     8.9825729
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000174",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526257,
+     8.9825659
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000175",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349893,
+     8.9838555
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000176",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346041,
+     8.9838824
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000177",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.53421,
+     8.9838581
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000178",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338518,
+     8.983837
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000179",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334957,
+     8.9838481
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000180",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331243,
+     8.9838305
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000181",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327603,
+     8.9838364
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000182",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.532417,
+     8.983825
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000183",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320642,
+     8.9838472
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000184",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316755,
+     8.9838555
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000185",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313178,
+     8.9838383
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000186",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309697,
+     8.9838411
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000187",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530621,
+     8.9838689
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000188",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302217,
+     8.9838561
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000189",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298844,
+     8.9838433
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000190",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294839,
+     8.9838278
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000191",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291579,
+     8.9838597
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000192",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288007,
+     8.9838224
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000193",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283983,
+     8.9838257
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000194",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280713,
+     8.983856
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000195",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277062,
+     8.983834
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000196",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273195,
+     8.983844
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000197",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2002
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269407,
+     8.9838343
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000198",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266139,
+     8.9838364
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000199",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526244,
+     8.9838157
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000200",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349443,
+     8.9851131
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000201",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345698,
+     8.985116
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000202",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342318,
+     8.9851056
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000203",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338873,
+     8.9851432
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000204",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335308,
+     8.9851097
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000205",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331551,
+     8.9851233
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000206",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2015
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327966,
+     8.9851344
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000207",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324031,
+     8.9851324
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000208",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320697,
+     8.9851124
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000209",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316849,
+     8.9851129
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000210",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313108,
+     8.9851395
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000211",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309532,
+     8.9851207
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000212",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306102,
+     8.985127
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000213",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302134,
+     8.9851301
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000214",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298545,
+     8.9851225
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000215",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294896,
+     8.9850883
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000216",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291589,
+     8.9851075
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000217",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287956,
+     8.9850811
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000218",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2004
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283878,
+     8.9851093
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000219",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280529,
+     8.9851244
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000220",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276945,
+     8.9850989
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000221",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273205,
+     8.9850931
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000222",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269473,
+     8.9850701
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000223",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265673,
+     8.9851187
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000224",
+    "status": "RETIRED",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262402,
+     8.9850709
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000225",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349312,
+     8.9863681
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000226",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346164,
+     8.986378
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000227",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342238,
+     8.9863666
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000228",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338556,
+     8.9863863
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000229",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335206,
+     8.9863883
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000230",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533155,
+     8.9863758
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000231",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.532776,
+     8.9863601
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000232",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323824,
+     8.9863618
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000233",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320387,
+     8.9863752
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000234",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316566,
+     8.9863561
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000235",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312997,
+     8.9863893
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000236",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309544,
+     8.9863613
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000237",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305733,
+     8.9863649
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000238",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302514,
+     8.9863686
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000239",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298826,
+     8.9863684
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000240",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2004
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294796,
+     8.9863443
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000241",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291175,
+     8.9863488
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000242",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287844,
+     8.9863882
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000243",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284045,
+     8.9863399
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000244",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280365,
+     8.986366
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000245",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276584,
+     8.9863635
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000246",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273091,
+     8.9863536
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000247",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269557,
+     8.9863575
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000248",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526594,
+     8.986375
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000249",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262273,
+     8.9863768
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000250",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349409,
+     8.9876459
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000251",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345654,
+     8.9876478
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000252",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342242,
+     8.9876421
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000253",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338716,
+     8.9876536
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000254",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335083,
+     8.9876632
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000255",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331169,
+     8.9876369
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000256",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327492,
+     8.987641
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000257",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324241,
+     8.9876723
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000258",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320626,
+     8.987623
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000259",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316699,
+     8.9876438
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000260",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313305,
+     8.9876561
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000261",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309299,
+     8.987624
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000262",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305942,
+     8.9876171
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000263",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302394,
+     8.9876206
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000264",
+    "status": "RETIRED",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298331,
+     8.9876613
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000265",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295107,
+     8.9876107
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000266",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291404,
+     8.9876189
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000267",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287838,
+     8.987609
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000268",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528422,
+     8.9876119
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000269",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280633,
+     8.9876381
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000270",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276977,
+     8.9876161
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000271",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273274,
+     8.9876324
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000272",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269702,
+     8.9876321
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000273",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526577,
+     8.9876446
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000274",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262085,
+     8.9875973
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000275",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349498,
+     8.9889441
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000276",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345902,
+     8.9889299
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000277",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342163,
+     8.9889037
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000278",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338322,
+     8.9889353
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000279",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334697,
+     8.9889383
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000280",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331501,
+     8.9889044
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000281",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327786,
+     8.988939
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000282",
+    "status": "RETIRED",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324119,
+     8.9889123
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000283",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320474,
+     8.988919
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000284",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.531666,
+     8.9889381
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000285",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313108,
+     8.9889029
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000286",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309669,
+     8.988926
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000287",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305855,
+     8.9888977
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000288",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302134,
+     8.9889223
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000289",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298727,
+     8.9889102
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000290",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294691,
+     8.9888877
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000291",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291479,
+     8.9888971
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000292",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287365,
+     8.9888903
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000293",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284178,
+     8.988876
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000294",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2015
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280134,
+     8.9888718
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000295",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2015
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276463,
+     8.9888875
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000296",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2004
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272784,
+     8.9888682
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000297",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269243,
+     8.9888748
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000298",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265616,
+     8.9889037
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000299",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262053,
+     8.9889013
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000300",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349237,
+     8.9902037
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000301",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345952,
+     8.9901795
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000302",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342094,
+     8.990209
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000303",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338468,
+     8.9901915
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000304",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334644,
+     8.9901646
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000305",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331221,
+     8.9901642
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000306",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327625,
+     8.9901926
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000307",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323849,
+     8.9901629
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000308",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2002
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320414,
+     8.9901796
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000309",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316844,
+     8.9902045
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000310",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313024,
+     8.9901494
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000311",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309419,
+     8.9901486
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000312",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530588,
+     8.9902002
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000313",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302169,
+     8.9901766
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000314",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298533,
+     8.9901503
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000315",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294915,
+     8.9901906
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000316",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291248,
+     8.9901883
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000317",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287444,
+     8.9901681
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000318",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284018,
+     8.9901713
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000319",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280025,
+     8.9901508
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000320",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276406,
+     8.9901373
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000321",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273004,
+     8.9901655
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000322",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526945,
+     8.9901478
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000323",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2002
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265698,
+     8.9901663
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000324",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261889,
+     8.9901741
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000325",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2002
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349257,
+     8.9914305
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000326",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345535,
+     8.9914603
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000327",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342046,
+     8.9914392
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000328",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338352,
+     8.9914726
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000329",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334903,
+     8.9914376
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000330",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2015
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331021,
+     8.9914554
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000331",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327674,
+     8.991451
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000332",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323767,
+     8.9914409
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000333",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320038,
+     8.9914546
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000334",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316798,
+     8.991456
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000335",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2007
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312897,
+     8.9914458
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000336",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309542,
+     8.9914548
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000337",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530556,
+     8.9914655
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000338",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302273,
+     8.9914336
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000339",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529817,
+     8.9914371
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000340",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1986
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294969,
+     8.9914086
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000341",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290881,
+     8.9914494
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000342",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528733,
+     8.9914331
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000343",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283805,
+     8.9914256
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000344",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280065,
+     8.991407
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000345",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276419,
+     8.9914488
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000346",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.52727,
+     8.9914204
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000347",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269439,
+     8.9914347
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000348",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265618,
+     8.9914043
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000349",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262249,
+     8.991447
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000350",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349225,
+     8.9927051
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000351",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534583,
+     8.9927049
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000352",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341976,
+     8.9927391
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000353",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338334,
+     8.9927406
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000354",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334756,
+     8.9927012
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000355",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2004
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331086,
+     8.9927137
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000356",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327316,
+     8.9927265
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000357",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323658,
+     8.9927329
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000358",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320189,
+     8.9927044
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000359",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316492,
+     8.9927104
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000360",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312673,
+     8.9927211
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000361",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309478,
+     8.9927193
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000362",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305841,
+     8.9927206
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000363",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530222,
+     8.9927076
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000364",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298272,
+     8.9926808
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000365",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294763,
+     8.9927228
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000366",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290931,
+     8.9927192
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000367",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287349,
+     8.9927141
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000368",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283897,
+     8.9926748
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000369",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279951,
+     8.9926789
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000370",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2002
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276386,
+     8.9927067
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000371",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273018,
+     8.9926663
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000372",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269327,
+     8.9927167
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000373",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265717,
+     8.9926826
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000374",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262164,
+     8.9926997
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000375",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349429,
+     8.9940096
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000376",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345361,
+     8.9939812
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000377",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341996,
+     8.9939758
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000378",
+    "status": "RETIRED",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2002
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338387,
+     8.99399
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000379",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533456,
+     8.993987
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000380",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331019,
+     8.9939763
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000381",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327171,
+     8.9939852
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000382",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323618,
+     8.9940019
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000383",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320145,
+     8.9939751
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000384",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316564,
+     8.993959
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000385",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312592,
+     8.9939672
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000386",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309101,
+     8.9939667
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000387",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305336,
+     8.993951
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000388",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302153,
+     8.9939514
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000389",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298114,
+     8.9939781
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000390",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294594,
+     8.993958
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000391",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291235,
+     8.99399
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000392",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287344,
+     8.9939499
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000393",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283653,
+     8.9939406
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000394",
+    "status": "RETIRED",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280382,
+     8.9939748
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000395",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276502,
+     8.9939801
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000396",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272663,
+     8.9939459
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000397",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269315,
+     8.9939404
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000398",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265588,
+     8.9939381
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000399",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261958,
+     8.9939549
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000400",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349294,
+     8.9952527
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000401",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534532,
+     8.9952398
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000402",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1987
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341758,
+     8.9952267
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000403",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338485,
+     8.9952491
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000404",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334362,
+     8.9952734
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000405",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5330789,
+     8.9952553
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000406",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327476,
+     8.9952455
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000407",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323538,
+     8.995223
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000408",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320298,
+     8.9952294
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000409",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316173,
+     8.9952301
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000410",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312716,
+     8.9952542
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000411",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309086,
+     8.9952588
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000412",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305753,
+     8.9952589
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000413",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5301675,
+     8.9952617
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000414",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298511,
+     8.9952603
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000415",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2001
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294757,
+     8.9952573
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000416",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291175,
+     8.995208
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000417",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287191,
+     8.99521
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000418",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283868,
+     8.9952177
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000419",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279841,
+     8.9952296
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000420",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2011
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276343,
+     8.9952035
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000421",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273042,
+     8.9952428
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000422",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269421,
+     8.9952289
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000423",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265758,
+     8.9952234
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000424",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261818,
+     8.9952014
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000425",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5348971,
+     8.9965068
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000426",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345641,
+     8.9965004
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000427",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341668,
+     8.9965364
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000428",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338463,
+     8.9965206
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000429",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334419,
+     8.9965272
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000430",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5330712,
+     8.9965019
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000431",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327159,
+     8.9965045
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000432",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323562,
+     8.9965049
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000433",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2016
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5319847,
+     8.9965227
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000434",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316644,
+     8.9965221
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000435",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312919,
+     8.9964899
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000436",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309321,
+     8.9965284
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000437",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305478,
+     8.9964823
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000438",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5301707,
+     8.9965229
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000439",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298134,
+     8.9964783
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000440",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1995
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294375,
+     8.9964857
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000441",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1998
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291115,
+     8.9965159
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000442",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287162,
+     8.9964782
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000443",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528382,
+     8.9964895
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000444",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280139,
+     8.99649
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000445",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276262,
+     8.9964774
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000446",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2021
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272475,
+     8.9965011
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000447",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269038,
+     8.9965074
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000448",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2010
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265704,
+     8.9965073
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000449",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261761,
+     8.9964767
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000450",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2019
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349334,
+     8.9977879
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000451",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345237,
+     8.997771
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000452",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341695,
+     8.9977694
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000453",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1992
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533835,
+     8.9977635
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000454",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334754,
+     8.9978043
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000455",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2022
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331066,
+     8.9978
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000456",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 1991
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5326994,
+     8.9977924
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000457",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323641,
+     8.997777
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000458",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5319826,
+     8.997774
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000459",
+    "status": "RETIRED",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316268,
+     8.9977747
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000460",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 14,
+    "installed_year": 2006
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312665,
+     8.9977736
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000461",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530926,
+     8.9977667
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000462",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305186,
+     8.9977487
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000463",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.53019,
+     8.997747
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000464",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2017
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298109,
+     8.9977904
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000465",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2003
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294406,
+     8.9977634
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000466",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290794,
+     8.9977875
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000467",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5286999,
+     8.9977432
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000468",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283792,
+     8.9977631
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000469",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279959,
+     8.9977427
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000470",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276378,
+     8.9977438
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000471",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272702,
+     8.9977302
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000472",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269257,
+     8.9977336
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000473",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2005
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526561,
+     8.9977755
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000474",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2012
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261894,
+     8.9977417
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000475",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 14,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534914,
+     8.999058
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000476",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345435,
+     8.9990487
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000477",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341697,
+     8.9990437
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000478",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2013
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338046,
+     8.9990494
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000479",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 1989
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533453,
+     8.9990293
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000480",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5330892,
+     8.9990713
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000481",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327359,
+     8.9990607
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000482",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 2018
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323519,
+     8.999055
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000483",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320029,
+     8.9990388
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000484",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2015
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316545,
+     8.9990203
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000485",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 9,
+    "installed_year": 1999
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312697,
+     8.9990604
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000486",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530903,
+     8.9990275
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000487",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 14,
+    "installed_year": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305528,
+     8.9990103
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000488",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.53017,
+     8.9990246
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000489",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1996
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298065,
+     8.9990477
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000490",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 12,
+    "installed_year": 2009
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294353,
+     8.9990369
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000491",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1994
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290744,
+     8.9990424
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000492",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2014
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287104,
+     8.9990433
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000493",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 11,
+    "installed_year": 2000
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528365,
+     8.9990104
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000494",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 2023
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279754,
+     8.9990474
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000495",
+    "status": "ACTIVE",
+    "material": "wood",
+    "height_m": 11,
+    "installed_year": 1997
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276247,
+     8.9990197
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000496",
+    "status": "ACTIVE",
+    "material": "concrete",
+    "height_m": 12,
+    "installed_year": 2020
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272673,
+     8.9990291
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000497",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 9,
+    "installed_year": 1993
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526893,
+     8.9989931
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000498",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 11,
+    "installed_year": 1988
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265435,
+     8.9990455
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000499",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 1985
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261715,
+     8.9990053
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000500",
+    "status": "ACTIVE",
+    "material": "steel",
+    "height_m": 12,
+    "installed_year": 2008
+   }
+  }
+ ]
+}

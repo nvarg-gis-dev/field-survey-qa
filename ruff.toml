@@ -1,0 +1,6 @@
+# Repo-wide ruff settings: reuse the API's rules so scripts/ is linted the same way.
+extend = "api/pyproject.toml"
+
+[lint.extend-per-file-ignores]
+# Asserts in the generator only narrow Optional types for the type checker.
+"scripts/**" = ["S101"]
