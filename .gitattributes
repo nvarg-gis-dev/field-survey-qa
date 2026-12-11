@@ -1,0 +1,7 @@
+# Normalize line endings so shell scripts, Dockerfiles and generated sample
+# data are identical on Windows, macOS and Linux CI runners.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.kmz binary
+*.zip binary

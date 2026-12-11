@@ -1,0 +1,7289 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349736,
+     8.9749914
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000001",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346486,
+     8.9750039
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000002",
+    "crew": "CREW-3",
+    "captured_on": "2026-03-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534266,
+     8.9750207
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000003",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335954,
+     8.9750039
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000005",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331448,
+     8.9750055
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000006",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.532837,
+     8.9749678
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000007",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324212,
+     8.9749704
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000008",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5321149,
+     8.9749722
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000009",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317179,
+     8.974957
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000010",
+    "crew": "CREW-3",
+    "captured_on": "2026-03-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313638,
+     8.97497
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000011",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309501,
+     8.9749997
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000012",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306219,
+     8.9749384
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000013",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302372,
+     8.9749589
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000014",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302281,
+     8.9749588
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000014",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5299179,
+     8.9749705
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000015",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295796,
+     8.9749638
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000016",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291634,
+     8.9749707
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000017",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288612,
+     8.9749871
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000018",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284242,
+     8.9749221
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000019",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280956,
+     8.9750022
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000020",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277066,
+     8.9749959
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000021",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273433,
+     8.974969
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000022",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269622,
+     8.974986
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000023",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266146,
+     8.9749613
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000024",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262484,
+     8.9749505
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000025",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5350189,
+     8.9762447
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000026",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346013,
+     8.9762936
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000027",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5343021,
+     8.9763025
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000028",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5337276,
+     8.9762597
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-900029",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335223,
+     8.9762323
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000030",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331577,
+     8.9762947
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000031",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327804,
+     8.9762631
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000032",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324649,
+     8.9762442
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000033",
+    "crew": "CREW-3",
+    "captured_on": "2026-09-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320952,
+     8.9762569
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000034",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317103,
+     8.9762028
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000035",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313624,
+     8.9762305
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000036",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5310085,
+     8.9762361
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000037",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306128,
+     8.9762471
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000038",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302678,
+     8.9762084
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000039",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298814,
+     8.9762693
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000040",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295635,
+     8.9762705
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000041",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291513,
+     8.9762532
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000042",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287973,
+     8.9762636
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000043",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284369,
+     8.9762831
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000044",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283823,
+     8.9762828
+    ]
+   },
+   "properties": {
+    "pole_id": "pan-000044",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5281042,
+     8.9762147
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000045",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277051,
+     8.9762103
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000046",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273604,
+     8.9762466
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000047",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5270183,
+     8.9762159
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000048",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266306,
+     8.9762374
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000049",
+    "crew": "CREW-3",
+    "captured_on": "2026-09-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262638,
+     8.9762202
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000050",
+    "crew": "CREW-1",
+    "captured_on": "2026-05-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.535,
+     8.9775048
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000051",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346276,
+     8.9775196
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000052",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342492,
+     8.9775194
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000053",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5339086,
+     8.9775656
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000054",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335281,
+     8.9774985
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000055",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331624,
+     8.9775022
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000056",
+    "crew": "CREW-1",
+    "captured_on": "2026-05-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5328,
+     8.9775153
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000057",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324307,
+     8.977521
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000058",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320923,
+     8.9775193
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000059",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317065,
+     8.9774971
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000060",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313257,
+     8.9775132
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000061",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5310014,
+     8.9775323
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000062",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306072,
+     8.9775462
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000063",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302459,
+     8.9775175
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000064",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529533,
+     8.9775246
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000066",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529147,
+     8.9775253
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000067",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288288,
+     8.9774945
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000068",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284549,
+     8.9775074
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000069",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280713,
+     8.9775027
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000070",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277426,
+     8.9774824
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000071",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273777,
+     8.9775234
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000072",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269686,
+     8.977493
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000073",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266778,
+     8.9774964
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000074",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262679,
+     8.9775072
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000075",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349918,
+     8.9787791
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000076",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346125,
+     8.9788165
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000077",
+    "crew": "CREW-4",
+    "captured_on": "2026-07-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342443,
+     8.978831
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000078",
+    "crew": "CREW-4",
+    "captured_on": "2026-08-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338696,
+     8.9788081
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000079",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335223,
+     8.9787788
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000080",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5329751,
+     8.9787891
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-900081",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5328125,
+     8.9788107
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000082",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324227,
+     8.9787973
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000083",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320914,
+     8.9788049
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000084",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317318,
+     8.9788205
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000085",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313792,
+     8.9787789
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000086",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309648,
+     8.9787776
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000087",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530621,
+     8.9787542
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000088",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302928,
+     8.978743
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000089",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302837,
+     8.9787429
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000089",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529916,
+     8.9787532
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000090",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295316,
+     8.978799
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000091",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291844,
+     8.9787692
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000092",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288056,
+     8.9787911
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000093",
+    "crew": "CREW-3",
+    "captured_on": "2026-09-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284631,
+     8.9787718
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000094",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280606,
+     8.9787495
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000095",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276944,
+     8.9787582
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000096",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273483,
+     8.9787889
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000097",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5270151,
+     8.9787851
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000098",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266573,
+     8.9787951
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000099",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262264,
+     8.978761
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000100",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349577,
+     8.9800538
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000101",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346196,
+     8.9800715
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000102",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342798,
+     8.9800871
+    ]
+   },
+   "properties": {
+    "pole_id": "",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338783,
+     8.9800808
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000104",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335254,
+     8.9800753
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000105",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331573,
+     8.9800896
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000106",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327952,
+     8.9800719
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000107",
+    "crew": "CREW-3",
+    "captured_on": "2026-03-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.532439,
+     8.980004
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000108",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320919,
+     8.9800918
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000109",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316819,
+     8.9800482
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000110",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313367,
+     8.9800641
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000111",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5310216,
+     8.9800334
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000112",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530622,
+     8.9800621
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000113",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302282,
+     8.9800667
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000114",
+    "crew": "CREW-4",
+    "captured_on": "2026-08-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5299309,
+     8.9800148
+    ]
+   },
+   "properties": {
+    "pole_id": "NULL",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529541,
+     8.9800515
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000116",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291476,
+     8.9800482
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000117",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287687,
+     8.9800468
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000118",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284379,
+     8.9799882
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000119",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280525,
+     8.9800187
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000120",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276951,
+     8.980063
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000121",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273479,
+     8.9800599
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000122",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5270121,
+     8.9800684
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000123",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5266404,
+     8.9800159
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000124",
+    "crew": "CREW-4",
+    "captured_on": "2026-07-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262532,
+     8.9800512
+    ]
+   },
+   "properties": {
+    "pole_id": "N/A",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349649,
+     8.9809662
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000126",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5346214,
+     8.9813625
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000127",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342698,
+     8.98128
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000128",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5339158,
+     8.9813358
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000129",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335093,
+     8.9813188
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000130",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331835,
+     8.9813375
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000131",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327737,
+     8.9813196
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000132",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324324,
+     8.9812844
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000133",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320621,
+     8.981322
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000134",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316977,
+     8.9812867
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000135",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.531361,
+     8.9812829
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000136",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309636,
+     8.9813103
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000137",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306188,
+     8.981308
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000138",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302277,
+     8.9813354
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000139",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529926,
+     8.9813296
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000140",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529523,
+     8.9809637
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000141",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291548,
+     8.9813029
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000142",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287837,
+     8.9812808
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000143",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284087,
+     8.9812589
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000144",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280594,
+     8.9813247
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000145",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277136,
+     8.9813275
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000146",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273541,
+     8.9812707
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000147",
+    "crew": "CREW-4",
+    "captured_on": "2026-02-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269925,
+     8.9812667
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000148",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265981,
+     8.9812924
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000149",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262763,
+     8.9812505
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000150",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534971,
+     8.9825877
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000151",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534594,
+     8.9826205
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000152",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342553,
+     8.9826062
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000153",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338719,
+     8.9825982
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000154",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335502,
+     8.9826081
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000155",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331257,
+     8.982597
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000156",
+    "crew": "CREW-1",
+    "captured_on": "2026-05-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5328181,
+     8.9826018
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000157",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323958,
+     8.9825811
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000158",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320442,
+     8.9825857
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000159",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.531686,
+     8.9825807
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000160",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313566,
+     8.9825682
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000161",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309441,
+     8.9825912
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000162",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306115,
+     8.9826006
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000163",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302899,
+     8.9825586
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000164",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298839,
+     8.9825744
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000165",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295191,
+     8.9825958
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000166",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291149,
+     8.9825914
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000167",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287529,
+     8.9825659
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000168",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284097,
+     8.9825633
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000169",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280183,
+     8.9825462
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000170",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277167,
+     8.9825488
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000171",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273294,
+     8.9825729
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000172",
+    "crew": "CREW-4",
+    "captured_on": "2026-07-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269648,
+     8.9825666
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000173",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265654,
+     8.9825729
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000174",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349921,
+     8.9838356
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000176",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345974,
+     8.9838496
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000177",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342012,
+     8.9838378
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000178",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338511,
+     8.9838354
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000179",
+    "crew": "CREW-4",
+    "captured_on": "2026-08-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334798,
+     8.9838457
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000180",
+    "crew": "CREW-4",
+    "captured_on": "2026-07-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331338,
+     8.9838237
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000181",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327429,
+     8.9838436
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000182",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324223,
+     8.9838218
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000183",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320881,
+     8.9832196
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000184",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316995,
+     8.9838658
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000185",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313159,
+     8.9838707
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000186",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309847,
+     8.9838397
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000187",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305964,
+     8.983885
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000188",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302312,
+     8.9838592
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000189",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298843,
+     8.9838471
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000190",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291675,
+     8.9838585
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000192",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288225,
+     8.9838243
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000193",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283921,
+     8.9838226
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000194",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.0,
+     0.0
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000195",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5277013,
+     8.9838241
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000196",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273234,
+     8.9838237
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000197",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269547,
+     8.983827
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000198",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265972,
+     8.9838276
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000199",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265881,
+     8.9838276
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000199",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262353,
+     8.9838083
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000200",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349409,
+     8.9851112
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000201",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534558,
+     8.9851087
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000202",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5339089,
+     8.9851246
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000204",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335381,
+     8.9850928
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000205",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331496,
+     8.985117
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000206",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327643,
+     8.9851107
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000207",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324004,
+     8.9851171
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000208",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320764,
+     8.9851143
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000209",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317166,
+     8.9851162
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000210",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "pole_id": "PAN-000211",
+    "crew": "CREW-1",
+    "captured_on": "2026-05-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309496,
+     8.9851346
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000212",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306125,
+     8.9851191
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000213",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302444,
+     8.985139
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000214",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298561,
+     8.9851087
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000215",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294879,
+     8.9850804
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000216",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291661,
+     8.9851157
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000217",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288138,
+     8.9850953
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000218",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284069,
+     8.9851004
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000219",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280266,
+     8.9851396
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000220",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276932,
+     8.9850862
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000221",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5271411,
+     8.9850826
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-900222",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269468,
+     8.9850689
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000223",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262407,
+     8.985068
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000225",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349509,
+     8.9863612
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000226",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534604,
+     8.9863593
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000227",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342289,
+     8.9857225
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000228",
+    "crew": "CREW-4",
+    "captured_on": "2026-08-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338541,
+     8.986381
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000229",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5335004,
+     8.986395
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000230",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331728,
+     8.9863849
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000231",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327866,
+     8.9863523
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000232",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323781,
+     8.9863551
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000233",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320266,
+     8.9863647
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000234",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316651,
+     8.9863473
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000235",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313074,
+     8.9864042
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000236",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309458,
+     8.9863844
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000237",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305439,
+     8.9859891
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000238",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302505,
+     8.9863527
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000239",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298932,
+     8.9863599
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000240",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529132,
+     8.9863346
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000242",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287864,
+     8.9863717
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000243",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283931,
+     8.9863275
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000244",
+    "crew": "CREW-3",
+    "captured_on": "2026-03-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279982,
+     8.9863597
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000245",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276575,
+     8.9863459
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000246",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272858,
+     8.9863687
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000247",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269517,
+     8.9863392
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000248",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265911,
+     8.9863598
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000249",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262099,
+     8.9857548
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000250",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349398,
+     8.9876129
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000251",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345787,
+     8.9876572
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000252",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342076,
+     8.9876571
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000253",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.53353,
+     8.9876674
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000255",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331031,
+     8.9876144
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000256",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327493,
+     8.9876448
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000257",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324283,
+     8.9876472
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000258",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320671,
+     8.9876186
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000259",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.531672,
+     8.9876362
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000260",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313366,
+     8.9876555
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000261",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309238,
+     8.9876199
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000262",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305997,
+     8.9876184
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000263",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298592,
+     8.9876679
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000265",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295107,
+     8.9876112
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000266",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291274,
+     8.9875924
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000267",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5288107,
+     8.9876128
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000268",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284221,
+     8.9876142
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000269",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280696,
+     8.9876471
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000270",
+    "crew": "CREW-4",
+    "captured_on": "2026-07-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.527685,
+     8.9876226
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000271",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.527331,
+     8.9876038
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000272",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269596,
+     8.9876486
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000273",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265682,
+     8.9876326
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000274",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261993,
+     8.9876089
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000275",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349286,
+     8.9889321
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000276",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345932,
+     8.9889401
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000277",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342156,
+     8.9888885
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000278",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338265,
+     8.9889431
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000279",
+    "crew": "CREW-4",
+    "captured_on": "2026-02-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334685,
+     8.9889413
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000280",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331535,
+     8.9889245
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000281",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5324242,
+     8.9889044
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000283",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5,
+     95.0
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000284",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316865,
+     8.9889204
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000285",
+    "crew": "CREW-4",
+    "captured_on": "2026-07-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313386,
+     8.9889035
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000286",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309822,
+     8.9889209
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000287",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305765,
+     8.9888889
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000288",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302103,
+     8.9889182
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000289",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298635,
+     8.9889166
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000290",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529318,
+     8.9888902
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-900291",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291336,
+     8.9889024
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000292",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287555,
+     8.9888992
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000293",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5284326,
+     8.9888952
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000294",
+    "crew": "CREW-3",
+    "captured_on": "2026-03-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279994,
+     8.9888756
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000295",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276442,
+     8.9888846
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000296",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272692,
+     8.9888632
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000297",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526921,
+     8.9888866
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000298",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265708,
+     8.9885337
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000299",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262217,
+     8.988887
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000300",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349486,
+     8.9902136
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000301",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345704,
+     8.9901987
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000302",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342315,
+     8.9902189
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000303",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338274,
+     8.9901852
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000304",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334631,
+     8.9901374
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000305",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331186,
+     8.9901498
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000306",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327598,
+     8.9901714
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000307",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323774,
+     8.9901767
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000308",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320521,
+     8.9901643
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000309",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5317138,
+     8.990201
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000310",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5313104,
+     8.9901284
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000311",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309358,
+     8.9901425
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000312",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5306027,
+     8.9901927
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000313",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302023,
+     8.9901847
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000314",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529855,
+     8.9901587
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000315",
+    "crew": "CREW-4",
+    "captured_on": "2026-02-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5295073,
+     8.9901911
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000316",
+    "crew": "CREW-3",
+    "captured_on": "2026-09-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291228,
+     8.9901819
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000317",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287385,
+     8.9901575
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000318",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283948,
+     8.9901788
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000319",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276803,
+     8.9901536
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000321",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273414,
+     8.9901573
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000322",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526931,
+     8.9901434
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000323",
+    "crew": "CREW-1",
+    "captured_on": "2026-05-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265899,
+     8.9901515
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000324",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.526175,
+     8.990148
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000325",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349103,
+     8.9914297
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000326",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345698,
+     8.9914525
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000327",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5342184,
+     8.991451
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000328",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338253,
+     8.9914492
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000329",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334959,
+     8.9914259
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000330",
+    "crew": "CREW-4",
+    "captured_on": "2026-02-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5330845,
+     8.991437
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000331",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327455,
+     8.9914504
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000332",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323926,
+     8.9914317
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000333",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316908,
+     8.9914387
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000335",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312885,
+     8.9914291
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000336",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530984,
+     8.9914498
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000337",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305806,
+     8.9914554
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000338",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298295,
+     8.9914253
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000340",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294696,
+     8.9914092
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000341",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290849,
+     8.9914253
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000342",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290303,
+     8.9914251
+    ]
+   },
+   "properties": {
+    "pole_id": "pan-000342",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287419,
+     8.991436
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000343",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283945,
+     8.9914379
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000344",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280229,
+     8.9914032
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000345",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276499,
+     8.991451
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000346",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272787,
+     8.9914168
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000347",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269472,
+     8.9914248
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000348",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265552,
+     8.9914075
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000349",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262261,
+     8.9914412
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000350",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349117,
+     8.9927018
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000351",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345872,
+     8.9927063
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000352",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341745,
+     8.9927209
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000353",
+    "crew": "CREW-4",
+    "captured_on": "2026-02-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533823,
+     8.9927149
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000354",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334725,
+     8.9927225
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000355",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331019,
+     8.992716
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000356",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327392,
+     8.9927269
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000357",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323693,
+     8.9927222
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000358",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320229,
+     8.9927071
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000359",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316597,
+     8.9926995
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000360",
+    "crew": "CREW-4",
+    "captured_on": "2026-07-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309663,
+     8.9927246
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000362",
+    "crew": "CREW-3",
+    "captured_on": "2026-08-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305767,
+     8.9927237
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000363",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302088,
+     8.9927088
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000364",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298218,
+     8.9926849
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000365",
+    "crew": "CREW-2",
+    "captured_on": "2026-09-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294775,
+     8.9927156
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000366",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290629,
+     8.9927129
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000367",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528744,
+     8.99272
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000368",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283863,
+     8.9926557
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000369",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279798,
+     8.9926776
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000370",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276537,
+     8.9927229
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000371",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272933,
+     8.9926491
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000372",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269084,
+     8.9927255
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000373",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265718,
+     8.9927042
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000374",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262142,
+     8.9926993
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000375",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349518,
+     8.9940175
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000376",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345296,
+     8.9939814
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000377",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338494,
+     8.9939918
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000379",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533457,
+     8.9939689
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000380",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5331219,
+     8.993984
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000381",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327526,
+     8.9939881
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000382",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323682,
+     8.9940197
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000383",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320212,
+     8.9939841
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000384",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316618,
+     8.9939606
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000385",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312492,
+     8.9939609
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000386",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305201,
+     8.9939374
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000388",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5302112,
+     8.9939639
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000389",
+    "crew": "CREW-3",
+    "captured_on": "2026-03-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298023,
+     8.9940041
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000390",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294698,
+     8.9939393
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000391",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294153,
+     8.9939391
+    ]
+   },
+   "properties": {
+    "pole_id": "pan-000391",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5291371,
+     8.993999
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000392",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287291,
+     8.9935896
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000393",
+    "crew": "CREW-4",
+    "captured_on": "2026-08-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280535,
+     8.9939852
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000395",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276669,
+     8.9939959
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000396",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272273,
+     8.9939507
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000397",
+    "crew": "CREW-3",
+    "captured_on": "2026-09-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269235,
+     8.9939337
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000398",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265835,
+     8.99393
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000399",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262108,
+     8.9939353
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000400",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349059,
+     8.9952563
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000401",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345269,
+     8.9952356
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000402",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341781,
+     8.9952398
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000403",
+    "crew": "CREW-1",
+    "captured_on": "2026-02-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338489,
+     8.9952563
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000404",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334389,
+     8.9952687
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000405",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5330982,
+     8.9952286
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000406",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327512,
+     8.9952463
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000407",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323713,
+     8.9952226
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000408",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320292,
+     8.9952002
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000409",
+    "crew": "CREW-2",
+    "captured_on": "2026-11-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316297,
+     8.9952357
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000410",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312663,
+     8.9952385
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000411",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309064,
+     8.9952727
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000412",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305647,
+     8.9952575
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000413",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5301739,
+     8.9952532
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000414",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298447,
+     8.995263
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000415",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294671,
+     8.995259
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000416",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287079,
+     8.9952112
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000418",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283761,
+     8.9952295
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000419",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279952,
+     8.9952051
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000420",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276132,
+     8.9952069
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000421",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5273276,
+     8.9952332
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000422",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269316,
+     8.9952251
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000423",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261887,
+     8.9952204
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000425",
+    "crew": "CREW-3",
+    "captured_on": "2026-09-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349115,
+     8.996496
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000426",
+    "crew": "CREW-1",
+    "captured_on": "2026-04-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345612,
+     8.9965057
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000427",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.53416,
+     8.9965487
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000428",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338435,
+     8.9965272
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000429",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334454,
+     8.996528
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000430",
+    "crew": "CREW-4",
+    "captured_on": "2026-01-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5330698,
+     8.9965048
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000431",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327054,
+     8.996512
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000432",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323556,
+     8.9964939
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000433",
+    "crew": "CREW-2",
+    "captured_on": "2026-01-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5319837,
+     8.9965223
+    ]
+   },
+   "properties": {
+    "pole_id": "-",
+    "crew": "CREW-4",
+    "captured_on": "2026-02-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316616,
+     8.996552
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000435",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.531299,
+     8.9964957
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000436",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309176,
+     8.9965296
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000437",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305159,
+     8.996477
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000438",
+    "crew": "CREW-1",
+    "captured_on": "2026-07-17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5301663,
+     8.996512
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000439",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298181,
+     8.9964817
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000440",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294259,
+     8.9964899
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000441",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-09"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290943,
+     8.9965146
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000442",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287206,
+     8.9965149
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000443",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283766,
+     8.9964798
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000444",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5280234,
+     8.9964773
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000445",
+    "crew": "CREW-1",
+    "captured_on": "2026-05-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276134,
+     8.9964724
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000446",
+    "crew": "CREW-4",
+    "captured_on": "2026-08-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272458,
+     8.9965002
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000447",
+    "crew": "CREW-1",
+    "captured_on": "2026-01-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5268939,
+     8.9964959
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000448",
+    "crew": "CREW-3",
+    "captured_on": "2026-04-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265851,
+     8.9965104
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000449",
+    "crew": "CREW-3",
+    "captured_on": "2026-09-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261679,
+     8.9964812
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000450",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5349444,
+     8.9977972
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000451",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345339,
+     8.9977639
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000452",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341823,
+     8.9977871
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000453",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5338263,
+     8.9977717
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000454",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334583,
+     8.9978424
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000455",
+    "crew": "CREW-3",
+    "captured_on": "2026-05-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.53313,
+     8.9977901
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000456",
+    "crew": "CREW-4",
+    "captured_on": "2026-11-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327078,
+     8.9977809
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000457",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323788,
+     8.997773
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000458",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316434,
+     8.9977793
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000460",
+    "crew": "CREW-4",
+    "captured_on": "2026-02-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312658,
+     8.9977802
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000461",
+    "crew": "CREW-3",
+    "captured_on": "2026-10-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5309191,
+     8.9977749
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000462",
+    "crew": "CREW-4",
+    "captured_on": "2026-10-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5305236,
+     8.9977775
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000463",
+    "crew": "CREW-3",
+    "captured_on": "2026-03-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5301869,
+     8.9977218
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000464",
+    "crew": "CREW-3",
+    "captured_on": "2026-02-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5298247,
+     8.9977668
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000465",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294403,
+     8.9977617
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000466",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290857,
+     8.9978148
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000467",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-25"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5286924,
+     8.997753
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000468",
+    "crew": "CREW-1",
+    "captured_on": "2026-09-27"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.528392,
+     8.9977496
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000469",
+    "crew": "CREW-1",
+    "captured_on": "2026-03-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279954,
+     8.9977451
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000470",
+    "crew": "CREW-3",
+    "captured_on": "2026-11-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276631,
+     8.9977414
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000471",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.52727,
+     8.9977273
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000472",
+    "crew": "CREW-1",
+    "captured_on": "2026-06-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5269369,
+     8.9977264
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000473",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265634,
+     8.9977767
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000474",
+    "crew": "CREW-3",
+    "captured_on": "2026-01-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5261811,
+     8.9977563
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000475",
+    "crew": "CREW-1",
+    "captured_on": "2026-08-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.534918,
+     8.9990518
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000476",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5345375,
+     8.999057
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000477",
+    "crew": "CREW-4",
+    "captured_on": "2026-04-16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5341756,
+     8.9990545
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000478",
+    "crew": "CREW-1",
+    "captured_on": "2026-10-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5337912,
+     8.9990669
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000479",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5334288,
+     8.9990175
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000480",
+    "crew": "CREW-2",
+    "captured_on": "2026-02-21"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.533089,
+     8.9990715
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000481",
+    "crew": "CREW-3",
+    "captured_on": "2026-06-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5327373,
+     8.9990519
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000482",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5323721,
+     8.9990563
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000483",
+    "crew": "CREW-2",
+    "captured_on": "2026-04-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5320134,
+     8.99904
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000484",
+    "crew": "CREW-4",
+    "captured_on": "2026-03-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5316654,
+     8.9990054
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000485",
+    "crew": "CREW-1",
+    "captured_on": "2026-11-13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5312665,
+     8.9990624
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000486",
+    "crew": "CREW-2",
+    "captured_on": "2026-05-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530895,
+     8.9990571
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000487",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.530549,
+     8.9990169
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000488",
+    "crew": "CREW-1",
+    "captured_on": "2026-05-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     200.0,
+     9.0
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000489",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.529785,
+     8.9990351
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000490",
+    "crew": "CREW-2",
+    "captured_on": "2026-03-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5294495,
+     8.9990364
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000491",
+    "crew": "CREW-2",
+    "captured_on": "2026-07-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5290757,
+     8.9990302
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000492",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-26"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5287145,
+     8.99906
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000493",
+    "crew": "CREW-2",
+    "captured_on": "2026-08-18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5283761,
+     8.9989915
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000494",
+    "crew": "CREW-4",
+    "captured_on": "2026-06-22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5279625,
+     8.999054
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000495",
+    "crew": "CREW-2",
+    "captured_on": "2026-06-14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5276332,
+     8.9989982
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000496",
+    "crew": "CREW-3",
+    "captured_on": "2026-07-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5272774,
+     8.9990284
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000497",
+    "crew": "CREW-4",
+    "captured_on": "2026-09-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5268771,
+     8.998979
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000498",
+    "crew": "CREW-4",
+    "captured_on": "2026-08-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5265446,
+     8.9990546
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000499",
+    "crew": "CREW-2",
+    "captured_on": "2026-10-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5262039,
+     8.9990195
+    ]
+   },
+   "properties": {
+    "pole_id": "PAN-000500",
+    "crew": "CREW-4",
+    "captured_on": "2026-05-07"
+   }
+  }
+ ]
+}
