@@ -34,3 +34,7 @@ Thumbs.db
 
 # Local Claude Code overrides (shared settings.json stays tracked)
 .claude/settings.local.json
+
+CLAUDE.md
+PLAN.md
+.claude/
